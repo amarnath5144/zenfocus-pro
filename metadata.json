@@ -1,0 +1,6 @@
+{
+  "name": "ZenFocus Pro",
+  "description": "Calm Sanctuary focus timer with interactive Bonsai Canvas, procedural 16-bit PCM meditative soundscapes (Om Chanting, ASMR Rain, Singing Bowl, Forest Wind), package-level app blocker with overlay guard, and MIUI 14 setup toolkit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

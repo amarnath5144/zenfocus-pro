@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZenFocus Pro</string>
+    <string name="sanctuary_subtitle">Calm Sanctuary &amp; Deep Focus</string>
+    <string name="tab_sanctuary">Sanctuary</string>
+    <string name="tab_soundscapes">Soundscapes</string>
+    <string name="tab_app_blocker">App Blocker</string>
+    <string name="tab_guard_setup">MIUI Guard</string>
+    <string name="tap_bonsai_to_begin">Tap the Bonsai Tree to Enter Focus</string>
+    <string name="focus_session_active">Sanctuary Shield Active</string>
+    <string name="accessibility_service_description">ZenFocus Pro uses Accessibility strictly to detect when a blocked package is opened during an active focus timer and display the Calm Sanctuary overlay. It never reads screen text, passwords, or view hierarchies.</string>
+    <string name="device_admin_label">ZenFocus Pro Anti-Uninstall Guard</string>
+    <string name="device_admin_description">Optional focus guard that prevents impulsively uninstalling ZenFocus Pro during an active deep focus commitment. Disable this toggle anytime in the MIUI Guard screen before uninstalling.</string>
+    <string name="notification_channel_name">ZenFocus Active Timer</string>
+    <string name="notification_channel_desc">Shows remaining focus session countdown and keeps the meditative soundscape alive on MIUI 14.</string>
+    <string name="overlay_return_button">Return to Focus Sanctuary</string>
+    <string name="overlay_calm_quote">Breathe deeply. This distraction can wait until your Bonsai completes its growth.</string>
+</resources>
